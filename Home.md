@@ -5,3 +5,4 @@ Welcome to the ParticleLib wiki!
 - Projector(投影器)
 - Coordinate(坐标器)
 - EquationRenderer(函数渲染器)
+- BezierCurve(贝塞尔曲线)
