@@ -12,7 +12,7 @@ renderer.alwaysShowAsync();
 ```java
 ParametricEquationRenderer renderer = new ParametricEquationRenderer(player.getLocation(), t -> 2 * Math.pow(Math.cos(t), 3), t -> 2 * Math.pow(Math.sin(t), 3));
 renderer.alwaysShowAsync();
-ParametricEquationRendererrenderer = new ParametricEquationRenderer(player.getLocation(), Math::cos, Math::sin);
+ParametricEquationRenderer renderer = new ParametricEquationRenderer(player.getLocation(), Math::cos, Math::sin);
 renderer.setDt(30);
 renderer.alwaysShowAsync();
 ```
