@@ -1,10 +1,10 @@
 # 如何使用
 
 # 一些例子
-## 一般方程渲染器
+## 一个抛物线
 ```java
 GeneralFunctionRenderer renderer = new GeneralFunctionRenderer(player.getLocation(), x -> {
-    return (8 * Math.pow(1, 3)) / (Math.pow(x, 2) + (4 * Math.pow(1, 2)));
+    return Math.pow(x, 2);
 });
 renderer.alwaysShowAsync();
 ```
