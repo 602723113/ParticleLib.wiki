@@ -3,16 +3,16 @@
 # 一些例子
 ## 一个抛物线
 ```java
-GeneralFunctionRenderer renderer = new GeneralFunctionRenderer(player.getLocation(), x -> {
+GeneralEquationRenderer renderer = new GeneralEquationRenderer(player.getLocation(), x -> {
     return Math.pow(x, 2);
 });
 renderer.alwaysShowAsync();
 ```
 ## 参数方程渲染器
 ```java
-ParametricFunctionRenderer renderer = new ParametricFunctionRenderer(player.getLocation(), t -> 2 * Math.pow(Math.cos(t), 3), t -> 2 * Math.pow(Math.sin(t), 3));
+ParametricEquationRenderer renderer = new ParametricEquationRenderer(player.getLocation(), t -> 2 * Math.pow(Math.cos(t), 3), t -> 2 * Math.pow(Math.sin(t), 3));
 renderer.alwaysShowAsync();
-ParametricFunctionRenderer renderer = new ParametricFunctionRenderer(player.getLocation(), Math::cos, Math::sin);
+ParametricEquationRendererrenderer = new ParametricEquationRenderer(player.getLocation(), Math::cos, Math::sin);
 renderer.setDt(30);
 renderer.alwaysShowAsync();
 ```
