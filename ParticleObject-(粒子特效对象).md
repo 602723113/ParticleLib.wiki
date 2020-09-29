@@ -8,3 +8,6 @@ Line line = new Line();
 
 
 # 一般特效
+## Circle(圆)
+
+## Sphere(球)
