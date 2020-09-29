@@ -14,14 +14,53 @@
 
 # 基础特效
 ## Line(线)
+通过给定**两个** Location , ParticleLib 会自动帮你做好画线的操作
 ```java
-Line line = new Line();
+Player player = ...;
+Location loc1 = player.getLocation();
+Location loc2 = player.getEyeLocation();
+Line line = new Line(loc1, loc2);
+line.show();
+// 如果你还想使 line 一直显示, 你可以调用
+// line.alwaysShowAsync();
 ```
 
 ## Arc(弧)
+```java
+Player player = ...;
+Arc arc = new Arc(player.getLocation())
+    .setAngle(180D) // 设置弧的角度
+    .setRadius(1.5) // 设置弧距离原点的距离
+    .setStep(2); // 设置弧上的每个粒子点的间隔
+arc.show();
 
+// 当然你不想使用上面的链式来做也可以使用下面的构造器之间构造
+// Arc arc = new Arc(player.getLocation(), 180D, 1.5, 2);
+```
 
 # 一般特效
 ## Circle(圆)
+如果在一开始你只指定了圆的圆点, 那 ParticleLib 就会从全部默认的参数来进行显示
+默认参数为: 半径为 1, 粒子点间隔为 1
+```java
+Player player = ...;
+Circle circle = new Circle(player.getLocation());
+circle.alwaysShowAsync();
 
+// 当然你也可以和下面一样的方式来设置参数, 或者直接在构造器里直接指定
+// circle.setRadius(5D)
+//       .setOrigin(player.getLocation().add(1, 0, 0));
+```
 ## Sphere(球)
+该球利用的斐波那契算法来生成一个较为致密的球, 而不是以经纬的方式来生成
+算法为: https://stackoverflow.com/questions/9600801/evenly-distributing-n-points-on-a-sphere/26127012#26127012
+```java
+Sphere sphere = new Sphere(player.getLocation());
+sphere.alwaysShowAsync();
+
+// 你可以通过下面的几种方式来设置参数
+
+sphere.setRadius(5) // 设置球的半径
+      .setOrigin(player.getLocation()) // 设置球的原点
+      .setSample(100); // 设置球的采样点个数
+```
