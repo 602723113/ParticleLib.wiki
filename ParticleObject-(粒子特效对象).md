@@ -10,7 +10,7 @@
 目的是关闭当前一直在显示的特效
 
 ### ShowType
-如果你想指定当前显示特效是 Sync 还是 Async , 你可以使用 getShowType 的方法来获取
+如果你想知道当前显示特效是 Sync 还是 Async , 你可以使用 getShowType 的方法来获取
 
 # 基础特效
 ## Line(线)
