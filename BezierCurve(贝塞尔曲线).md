@@ -3,7 +3,7 @@
 本库暂时仅提供 3个点 和 4个点 的贝塞尔曲线构造
 
 # 二阶贝塞尔曲线
-提供3个点, 即可生成一条较为平滑的曲线
+提供 3 个点, 即可生成一条较为平滑的曲线
 ```java
 Location p0 = player.getLocation();
 Location p1 = player.getEyeLocation();
@@ -14,6 +14,7 @@ twoRank.alwaysShowAsync();
 ![TwoRankBezier.png](https://i.loli.net/2020/11/02/gwXroM3PTG1WK5p.png)
 
 # 三阶贝塞尔曲线
+提供 4 个点, 即生成一条较为平滑的曲线
 ```java
 Location p0 = player.getLocation();
 Location p1 = player.getLocation().add(0, 3, 0);
