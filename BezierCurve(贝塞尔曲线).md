@@ -7,7 +7,7 @@
 ```java
 Location p0 = player.getLocation();
 Location p1 = player.getEyeLocation();
-Location p2 = player.getLocation().add(2,0,0);
+Location p2 = player.getLocation().add(2, 0, 0);
 TwoRankBezierCurve twoRank = new TwoRankBezierCurve(p0, p1, p2);
 twoRank.alwaysShowAsync();
 ```
@@ -16,9 +16,9 @@ twoRank.alwaysShowAsync();
 # 三阶贝塞尔曲线
 ```java
 Location p0 = player.getLocation();
-Location p1 = player.getLocation().add(0,3,0);
-Location p2 = player.getLocation().add(3,0,0);
-Location p3 = p2.clone().add(2, 5,0);
+Location p1 = player.getLocation().add(0, 3, 0);
+Location p2 = player.getLocation().add(3, 0, 0);
+Location p3 = p2.clone().add(2, 5, 0);
 ThreeRankBezierCurve threeRank = new ThreeRankBezierCurve(p0, p1, p2, p3);
 threeRank.alwaysShowAsync();
 ```
