@@ -24,6 +24,7 @@ line.show();
 // 如果你还想使 line 一直显示, 你可以调用
 // line.alwaysShowAsync();
 ```
+![Line.png](https://i.loli.net/2020/11/02/C6SvR1ilBcjwANo.png)
 
 ## Arc(弧)
 ```java
@@ -37,6 +38,7 @@ arc.show();
 // 当然你不想使用上面的链式来做也可以使用下面的构造器之间构造
 // Arc arc = new Arc(player.getLocation(), 180D, 1.5, 2);
 ```
+![Arc.png](https://i.loli.net/2020/11/02/NuFptKA6UskdJPf.png)
 
 # 一般特效
 ## Circle(圆)
@@ -51,6 +53,8 @@ circle.alwaysShowAsync();
 // circle.setRadius(5D)
 //       .setOrigin(player.getLocation().add(1, 0, 0));
 ```
+![Circle.png](https://i.loli.net/2020/11/02/itl7pQ2hMNuLVTI.png)
+
 ## Sphere(球)
 该球利用的斐波那契算法来生成一个较为致密的球, 而不是以经纬的方式来生成
 算法为: https://stackoverflow.com/questions/9600801/evenly-distributing-n-points-on-a-sphere/26127012#26127012
@@ -64,3 +68,4 @@ sphere.setRadius(5) // 设置球的半径
       .setOrigin(player.getLocation()) // 设置球的原点
       .setSample(100); // 设置球的采样点个数
 ```
+![Sphere.png](https://i.loli.net/2020/11/02/uaWmdFpIcvogl4O.png)
