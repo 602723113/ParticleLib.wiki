@@ -126,3 +126,17 @@ polygon.setSide(4);
 ```
 ![Polygon.png](https://i.loli.net/2021/04/09/O7Pkj3m6IvEMeuF.png)
 ![Polygon2.png](https://i.loli.net/2021/04/09/MlFB9GnJKa31jXL.png)
+
+## Astroid(星形线)
+这个是我觉得比较好看的一个特效
+```java
+Astroid astroid = new Astroid(player.getLocation());
+astroid.setParticle(Particle.FIREWORKS_SPARK);
+astroid.show();
+
+// 默认的半径长为1, 可以通过调用下面的方法或使用构造器来更改半径长
+Astroid astroid = new Astroid(3, player.getLocation());
+// 或
+astroid.setRadius(3D);
+```
+![Astroid.png](https://i.loli.net/2021/04/09/mG7BWILirg1UTsD.png)
