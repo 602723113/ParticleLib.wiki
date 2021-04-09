@@ -111,3 +111,18 @@ sphere.setRadius(5) // 设置球的半径
       .setSample(100); // 设置球的采样点个数
 ```
 ![Sphere.png](https://i.loli.net/2020/11/02/uaWmdFpIcvogl4O.png)
+
+## Polygon(多边形)
+直接上代码吧
+```java
+Polygon polygon = new Polygon(3, player.getLocation());
+polygon.setParticle(Particle.FLAME);
+polygon.setStep(0.5);
+polygon.alwaysShowAsync();
+```
+如果你想中途更改多边形的边数也可以直接调用下方的方法
+```java
+polygon.setSide(4);
+```
+![Polygon.png](https://i.loli.net/2021/04/09/O7Pkj3m6IvEMeuF.png)
+![Polygon2.png](https://i.loli.net/2021/04/09/MlFB9GnJKa31jXL.png)
