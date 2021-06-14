@@ -20,7 +20,8 @@ Bukkit.getScheduler().runTaskTimer(this, () -> {
     }
 }, 0L, 10L);
 ```
-具体效果：![2dprojector.png](https://i.loli.net/2021/06/14/klSxP49OdJqh2is.png)
+具体效果：  
+![2dprojector.png](https://i.loli.net/2021/06/14/klSxP49OdJqh2is.png)
 ## 发射螺旋!
 ```java
 Vector vector = player.getLocation().getDirection();
@@ -40,4 +41,5 @@ Bukkit.getScheduler().runTaskTimer(this, () -> {
     }
 }, 0L, 10L);
 ```
+具体效果：  
 ![3dprojector.png](https://i.loli.net/2021/06/14/yYg2AedTUKZVpRB.png)
