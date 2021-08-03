@@ -7,7 +7,7 @@
 跟 alwaysShow 一样, 只不过 ParticleLib 会使用异步的方式来执行计算并显示特效
 
 ### ParticleObject#alwaysPlay
-若特效类**已经实现 Playable 接口**，则可以使得当前的特效一直进行**步进播放**, 只不过 ParticleLib 会占用主线程来执行计算
+若特效类***已经实现 Playable 接口***，则可以使得当前的特效一直进行***步进播放***, 只不过 ParticleLib 会占用主线程来执行计算
 
 ### ParticleObject#alwaysPlayAsync
 跟 alwaysPlay 一样, 只不过 ParticleLib 会使用异步的方式来执行计算并显示特效
