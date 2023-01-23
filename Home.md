@@ -1,6 +1,16 @@
 Welcome to the ParticleLib wiki!  
 这是Zoyn在没事的时候写一写粒子的相关类库
 
+# 介绍
+ParticleLib 是一个基于 BukkitAPI 编写的**粒子特效**程序库，只需要简单的几步即可生成出你想要的粒子轨迹  
+
+若需要兼容其他服务端, 可移步至 [TabooLib](https://github.com/TabooLib/taboolib) 的 module-effect 两者都是 我(602723113/Zoyn/莫老) 所编写的内容, 但 Taboolib 更新会慢于 ParticleLib
+
+# 开始使用
+- 创建你的第一个圆
+- 如何做到持续的显示
+
+
 - [ParticleObject(粒子特效对象)](https://github.com/602723113/ParticleLib/wiki/ParticleObject-(%E7%B2%92%E5%AD%90%E7%89%B9%E6%95%88%E5%AF%B9%E8%B1%A1))
 - [Projector(投影器)](https://github.com/602723113/ParticleLib/wiki/Projector(%E6%8A%95%E5%BD%B1%E5%99%A8))
 - [Coordinate(坐标器)](https://github.com/602723113/ParticleLib/wiki/Coordinate(%E5%9D%90%E6%A0%87%E5%99%A8))
