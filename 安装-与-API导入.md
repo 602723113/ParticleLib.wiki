@@ -1,8 +1,8 @@
-# 安装 ParticleLib
+# 一、安装 ParticleLib
 
 你需要通过 [releases](https://github.com/602723113/ParticleLib/releases) 页面, 下载最新的 ParticleLib 并将其 放入 ./plugins 文件夹即可
 
-# 依赖于 ParticleLib
+# 二、依赖 ParticleLib
 
 ParticleLib 目前使用 JitPack 进行分发, mavenCentral 正在申请当中
 
