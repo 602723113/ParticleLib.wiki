@@ -1,20 +1,17 @@
 Welcome to the ParticleLib wiki!  
-这是Zoyn在没事的时候写一写粒子的相关类库
+
+这是 Zoyn 在没事的时候写一写粒子的相关类库 —— 2020年
 
 # 介绍
 ParticleLib 是一个基于 BukkitAPI 编写的**粒子特效**程序库，只需要简单的几步即可生成出你想要的粒子轨迹  
 
-若需要兼容其他服务端, 可移步至 [TabooLib](https://github.com/TabooLib/taboolib) 的 module-effect 两者都是 我(602723113/Zoyn/莫老) 所编写的内容, 但 Taboolib 更新会慢于 ParticleLib
+若需要兼容其他服务端, 可移步至 [TabooLib](https://github.com/TabooLib/taboolib) 的 [module-effect](https://github.com/TabooLib/taboolib/tree/master/module/module-effect) 两者都是 我(602723113/Zoyn/莫老) 所编写的内容, 但 Taboolib 更新会慢于 ParticleLib
 
 # 开始使用
 - 创建你的第一个圆
 - 如何做到持续的显示
 
-
-- [ParticleObject(粒子特效对象)](https://github.com/602723113/ParticleLib/wiki/ParticleObject-(%E7%B2%92%E5%AD%90%E7%89%B9%E6%95%88%E5%AF%B9%E8%B1%A1))
-- [Projector(投影器)](https://github.com/602723113/ParticleLib/wiki/Projector(%E6%8A%95%E5%BD%B1%E5%99%A8))
-- [Coordinate(坐标器)](https://github.com/602723113/ParticleLib/wiki/Coordinate(%E5%9D%90%E6%A0%87%E5%99%A8))
-- [EquationRenderer(函数渲染器)](https://github.com/602723113/ParticleLib/wiki/EquationRenderer(%E5%87%BD%E6%95%B0%E6%B8%B2%E6%9F%93%E5%99%A8))
-- [BezierCurve(贝塞尔曲线)](https://github.com/602723113/ParticleLib/wiki/BezierCurve(%E8%B4%9D%E5%A1%9E%E5%B0%94%E6%9B%B2%E7%BA%BF))
-- [Matrix(矩阵)](https://github.com/602723113/ParticleLib/wiki/Matrix(%E7%9F%A9%E9%98%B5))
-- [EffectGroup(特效组)](https://github.com/602723113/ParticleLib/wiki/EffectGroup(%E7%89%B9%E6%95%88%E7%BB%84))
+# 粒子特效对象
+在 ParticleLib 当中所有的特效都是通过 new 直接构造, 具体构造方法读者可以自行至源码处查阅, 注释已经写得比较清晰
+所有的特效都是基于 [ParticleObject](https://github.com/602723113/ParticleLib/blob/master/src/main/java/top/zoyn/particlelib/pobject/ParticleObject.java)  这个**抽象类**进行的构造
+因此 ParticleObject 是所有特效的基础, 且 ParticleObject 支持直接添加 Matrix 矩阵的方式直接对所要生成的粒子进行 变换(Transformation) 的操作
