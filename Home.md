@@ -2,7 +2,7 @@ Welcome to the ParticleLib wiki!
 
 这是 Zoyn 在没事的时候写一写粒子的相关类库 —— 2020年
 
-# 介绍
+# 前言
 ParticleLib 是一个基于 BukkitAPI 编写的**粒子特效**程序库，只需要简单的几步即可生成出你想要的粒子轨迹  
 
 若需要兼容其他服务端, 可移步至 [TabooLib](https://github.com/TabooLib/taboolib) 的 [module-effect](https://github.com/TabooLib/taboolib/tree/master/module/module-effect) 两者都是 我(602723113/Zoyn/莫老) 所编写的内容, 但 Taboolib 更新会慢于 ParticleLib
